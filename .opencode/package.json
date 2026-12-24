@@ -1,12 +1,12 @@
 {
   "dependencies": {
     "@opencode-ai/plugin": "1.18.4",
-    "solid-js": "^1.9.0"
+    "solid-js": "1.9.16"
   },
   "devDependencies": {
     "@opencode-ai/sdk": "^1.18.4",
-    "@opentui/core": "^0.4.5",
-    "@opentui/solid": "^0.4.5",
+    "@opentui/core": "0.9.8",
+    "@opentui/solid": "0.9.8",
     "@types/node": "^26.1.1",
     "typescript": "^5.9.3"
   },
@@ -14,8 +14,8 @@
     "@babel/core": "7.29.6",
     "seroval": "1.6.11",
     "zod": "4.6.6",
-    "cross-spawn": "7.1.0",
+    "cross-spawn": "7.1.1",
     "effect": "4.0.0-beta.103",
-    "minimatch": "11.0.8"
+    "toml": "5.0.1"
   }
 }
